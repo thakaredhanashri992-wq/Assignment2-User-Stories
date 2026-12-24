@@ -1,0 +1,13 @@
+Definition of Done (DoD) – Smart Career Guidance System
+A user story is considered Done when the following conditions are satisfied:
+1.Code Completed: The development of the required feature is completed successfully.
+2.Code Review: The written code is reviewed to ensure quality and correctness.
+3.Unit Testing: Unit testing is completed to check individual features.
+4.Acceptance Criteria: All acceptance criteria of the user story are satisfied.
+5.Bug Fixing: No critical bugs or errors remain in the feature.
+6.Documentation Updated: Project documentation is updated with the latest changes.
+7.Feature Testing: The feature is tested successfully in the test environment.
+8.Stakeholder Approval: The completed feature is reviewed and accepted by the responsible stakeholder.
+9.Security Check: Student information and login details are properly protected.
+10.Successful Integration: The feature works correctly with other modules of the system.
+
